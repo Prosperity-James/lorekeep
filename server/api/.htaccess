@@ -1,0 +1,24 @@
+# LOREKEEP API — Apache / LiteSpeed rules (XAMPP and cPanel)
+
+Options -Indexes
+DirectoryIndex disabled
+
+# Never serve configuration, the generated catalogue, logs, SQL or dotfiles.
+<FilesMatch "^(config.*\.php|catalog\.json|.*\.(sql|log|md|ini|bak|dist|example)|\..*)$">
+  Require all denied
+</FilesMatch>
+
+# Keep PHP errors out of responses (mod_php only; harmless elsewhere).
+<IfModule php_module>
+  php_flag display_errors off
+  php_flag display_startup_errors off
+</IfModule>
+<IfModule mod_php.c>
+  php_flag display_errors off
+  php_flag display_startup_errors off
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always unset X-Powered-By
+</IfModule>

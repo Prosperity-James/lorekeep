@@ -1,0 +1,145 @@
+{
+  "generated": "by scripts/build-catalog.mjs from src/data — do not edit by hand",
+  "items": {
+    "character": [
+      "chrono",
+      "madz",
+      "remi",
+      "jola",
+      "elijah-benson",
+      "maryam",
+      "nasir",
+      "max-anderson",
+      "matt-anderson",
+      "mark-anderson",
+      "king",
+      "oros"
+    ],
+    "universe": [
+      "chronelius",
+      "haven",
+      "flamebound"
+    ],
+    "story": [
+      "sure-odds"
+    ]
+  },
+  "fields": {
+    "character": {
+      "chrono": {
+        "legalName": "text",
+        "occupation": "text",
+        "affiliation": "text",
+        "location": "text",
+        "firstAppearance": "firstAppearance"
+      },
+      "madz": {
+        "appearance": "list",
+        "equipment": "list"
+      },
+      "remi": {
+        "alias": "text",
+        "legalName": "text",
+        "designation": "text",
+        "occupation": "text",
+        "affiliation": "text",
+        "location": "text",
+        "firstAppearance": "firstAppearance",
+        "appearance": "list",
+        "equipment": "list",
+        "profile": "list"
+      },
+      "jola": {
+        "alias": "text",
+        "legalName": "text",
+        "designation": "text",
+        "occupation": "text",
+        "affiliation": "text",
+        "location": "text",
+        "firstAppearance": "firstAppearance",
+        "appearance": "list",
+        "equipment": "list",
+        "profile": "list"
+      },
+      "elijah-benson": {
+        "alias": "text",
+        "location": "text",
+        "firstAppearance": "firstAppearance",
+        "appearance": "list",
+        "equipment": "list",
+        "profile": "list"
+      },
+      "maryam": {
+        "alias": "text",
+        "legalName": "text",
+        "designation": "text",
+        "occupation": "text",
+        "affiliation": "text",
+        "location": "text",
+        "firstAppearance": "firstAppearance",
+        "appearance": "list",
+        "equipment": "list",
+        "profile": "list"
+      },
+      "nasir": {
+        "alias": "text",
+        "legalName": "text",
+        "designation": "text",
+        "occupation": "text",
+        "affiliation": "text",
+        "location": "text",
+        "firstAppearance": "firstAppearance",
+        "appearance": "list",
+        "equipment": "list",
+        "profile": "list"
+      },
+      "max-anderson": {
+        "location": "text",
+        "firstAppearance": "firstAppearance",
+        "appearance": "list",
+        "equipment": "list"
+      },
+      "matt-anderson": {
+        "location": "text",
+        "firstAppearance": "firstAppearance",
+        "appearance": "list",
+        "equipment": "list",
+        "profile": "list"
+      },
+      "mark-anderson": {
+        "location": "text",
+        "firstAppearance": "firstAppearance",
+        "appearance": "list",
+        "equipment": "list",
+        "profile": "list"
+      },
+      "king": {
+        "alias": "text",
+        "legalName": "text",
+        "designation": "text",
+        "occupation": "text",
+        "affiliation": "text",
+        "location": "text",
+        "firstAppearance": "firstAppearance",
+        "appearance": "list",
+        "profile": "list"
+      },
+      "oros": {
+        "legalName": "text",
+        "firstAppearance": "firstAppearance",
+        "equipment": "list"
+      }
+    },
+    "universe": {
+      "chronelius": {
+        "sequence": "sequence"
+      },
+      "haven": {
+        "sequence": "sequence"
+      },
+      "flamebound": {
+        "subtitle": "text"
+      }
+    }
+  }
+}
